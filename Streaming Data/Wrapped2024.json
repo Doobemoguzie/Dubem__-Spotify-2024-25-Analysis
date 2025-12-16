@@ -1,0 +1,106 @@
+{
+  "topArtists": {
+    "numUniqueArtists": 1863,
+    "topArtists": [
+      {
+        "artistUri": "spotify:artist:3TVXtAsR1Inumwj472S9r4"
+      },
+      {
+        "artistUri": "spotify:artist:0iEtIxbK0KxaSlF7G42ZOp"
+      },
+      {
+        "artistUri": "spotify:artist:0Y5tJX1MQlPlqiwlOH1tJY"
+      },
+      {
+        "artistUri": "spotify:artist:6l3HvQ5sa6mXTsMTB19rO5"
+      },
+      {
+        "artistUri": "spotify:artist:2hlmm7s2ICUX0LVIhVFlZQ"
+      }
+    ],
+    "topArtistMilliseconds": 332023229,
+    "topArtistFanPercentage": 0.0022963774
+  },
+  "topPodcasts": {
+    "topPodcastsUri": [
+    ],
+    "topPodcastPercentage": 0.0,
+    "totalPodcastMilliseconds": 2123149
+  },
+  "topTracks": {
+    "topTracks": [
+      "spotify:track:4rXLjWdF2ZZpXCVTfWcshS",
+      "spotify:track:221qmpQeBNV87sUjQeUTVH",
+      "spotify:track:6wsqVwoiVH2kde4k4KKAFU",
+      "spotify:track:5wG3HvLhF6Y5KTGlK0IW3J",
+      "spotify:track:6w9GrSUaQQIaMBYtabge7p"
+    ],
+    "topTrackPlayCount": 91,
+    "topTrackFirstPlayedDate": "2024-01-02",
+    "distinctTracksPlayed": 4412
+  },
+  "yearlyMetrics": {
+    "totalMsListened": 3124757506,
+    "mostListenedDay": "2024-01-17",
+    "mostListenedDayMinutes": 789.2831,
+    "percentGreaterThanWorldwideUsers": 95.91814
+  },
+  "musicEvolution": {
+    "eras": [
+      {
+        "key": "0",
+        "peakMonth": 1,
+        "color": "red-green",
+        "genre": "rap",
+        "mood": "boujee",
+        "descriptor": "football",
+        "pivotalArtists": [
+          "spotify:artist:3TVXtAsR1Inumwj472S9r4",
+          "spotify:artist:0iEtIxbK0KxaSlF7G42ZOp",
+          "spotify:artist:2hlmm7s2ICUX0LVIhVFlZQ"
+        ],
+        "tracks": [
+          {
+            "trackName": "fukumean",
+            "trackUri": "spotify:track:4rXLjWdF2ZZpXCVTfWcshS"
+          },
+          {
+            "trackName": "Around Me (feat. Don Toliver)",
+            "trackUri": "spotify:track:221qmpQeBNV87sUjQeUTVH"
+          },
+          {
+            "trackName": "I KNOW ?",
+            "trackUri": "spotify:track:6wsqVwoiVH2kde4k4KKAFU"
+          }
+        ]
+      },
+      {
+        "key": "1",
+        "peakMonth": 8,
+        "color": "blue",
+        "genre": "r&b",
+        "mood": "smooth",
+        "descriptor": "throwback pop",
+        "pivotalArtists": [
+          "spotify:artist:3tlXnStJ1fFhdScmQeLpuG",
+          "spotify:artist:3TVXtAsR1Inumwj472S9r4",
+          "spotify:artist:57LYzLEk2LcFghVwuWbcuS"
+        ],
+        "tracks": [
+          {
+            "trackName": "JACKIE BROWN",
+            "trackUri": "spotify:track:2IlT65thKQQw248mhk2PjQ"
+          },
+          {
+            "trackName": "Pretty Little Fears (feat. J. Cole)",
+            "trackUri": "spotify:track:4at3d5QWnlibMVN75ECDrp"
+          },
+          {
+            "trackName": "To Summer, From Cole - Audio Hug",
+            "trackUri": "spotify:track:2f86Ae3R4OKAu1lEIqouih"
+          }
+        ]
+      }
+    ]
+  }
+}
